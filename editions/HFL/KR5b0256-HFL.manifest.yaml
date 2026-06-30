@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5b0256/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5b0256/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 天樞院都司須知格
+  date: '2015-08-29 00:15:21.148636'
+  source:
+    repository: kanripo
+    path: KR5b0256
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0256_000-HFL.yaml, hash: 'sha256:acd2646e06084f1099bc8949b8e33b1985257fcaa5b434c6ea11d37875a2f0b5'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0256_000-HFL.markers.yaml, hash: 'sha256:6a07b0e47c11cb20417c901bf73f8dfa9626fa12af1dae29e02c5472619e4735'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0256_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 1348
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:65bbc6468288f5bf7aba9350dd34a4d9a14e9bcd335ba081cd632bfd021294f7
